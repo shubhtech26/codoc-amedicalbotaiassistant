@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+backend/.cache/
+backend/data/
+node_modules/
+build/
+dist/
+
+
+# Flutter app ignores
+codoc_app/.dart_tool/
+codoc_app/build/
+codoc_app/ios/Pods/
+codoc_app/ios/.symlinks/
+codoc_app/ios/Flutter/Generated.xcconfig
+codoc_app/ios/Flutter/flutter_export_environment.sh
+codoc_app/ios/Flutter/Flutter.podspec
+codoc_app/ios/Runner.xcworkspace/
+codoc_app/android/.gradle/
+codoc_app/android/app/release/
+
+
